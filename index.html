@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>استوديو شهر | SHAHR STUDIO — قوالب ومنتجات رقمية عربية</title>
+<meta name="description" content="قوالب ومخططات وسورس كود تطبيقات وخدمات تصميم عربية من عبدالرحمن الشهراني.">
+<meta name="theme-color" content="#0F0D0B">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--bg:#0F0D0B;--glass:rgba(255,255,255,.055);--line:rgba(255,255,255,.11);--text:#F5F0E8;--muted:#ABA295;--amber:#F0A63A;--amber2:#FFD08A;--ok:#3DD68C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plex',sans-serif;background:var(--bg);color:var(--text);line-height:1.8;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0}
+.wrap{max-width:1160px;margin:0 auto;padding-left:20px;padding-right:20px}
+.orb{position:fixed;border-radius:50%;filter:blur(130px);z-index:-1;pointer-events:none}
+.o1{width:560px;height:560px;background:#F0A63A;opacity:.22;top:-220px;right:-160px}
+.o2{width:480px;height:480px;background:#8A4FFF;opacity:.16;bottom:-200px;left:-180px}
+/* nav */
+nav{position:sticky;top:12px;z-index:20;padding:0 20px;margin-top:12px}
+.nav{max-width:1160px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;background:rgba(20,17,14,.6);border:1px solid var(--line);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:20px;padding:10px 12px 10px 18px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Kufi';font-weight:900;font-size:19px}
+.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,var(--amber),#C9661E);display:grid;place-items:center;color:#1a1007;font-size:21px}
+.brand small{display:block;font-family:'Plex';font-weight:500;font-size:10px;letter-spacing:2px;color:var(--muted);line-height:1}
+.navl{display:flex;gap:22px;font-size:15px;color:var(--muted)}
+.navl a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--amber);color:#1a1007;font-weight:700;padding:11px 22px;border-radius:14px;transition:transform .15s,background .15s;font-size:15px}
+.btn:hover{transform:translateY(-2px);background:var(--amber2)}
+.btn.ghost{background:var(--glass);color:var(--text);border:1px solid var(--line)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+/* hero */
+.hero{padding:84px 0 56px;text-align:center}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--glass);border-radius:40px;padding:6px 16px;font-size:13.5px;color:var(--muted);margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
+h1{font-family:'Kufi';font-weight:900;font-size:clamp(34px,6.4vw,70px);line-height:1.38}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--amber2),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(16px,2.2vw,19px);max-width:640px;margin:18px auto 30px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.trust{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:40px;color:var(--muted);font-size:14px}
+.trust b{color:var(--text)}
+/* sections */
+section{padding:64px 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+h2{font-family:'Kufi';font-weight:900;font-size:clamp(25px,3.6vw,38px);line-height:1.4}
+.sh p{color:var(--muted);max-width:520px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--amber);letter-spacing:.5px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card:hover{transform:translateY(-4px);border-color:rgba(240,166,58,.45)}
+.thumb{aspect-ratio:4/3;background:#1b1713;overflow:hidden;position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.badge{position:absolute;top:12px;right:12px;background:var(--ok);color:#06210f;font-size:12px;font-weight:700;padding:3px 11px;border-radius:20px}
+.badge.hot{background:var(--amber);color:#1a1007}
+.cb{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.cb h3{font-size:18px;line-height:1.5;margin-bottom:4px}
+.cb p{color:var(--muted);font-size:14.5px;flex:1}
+.meta{font-size:12.5px;color:var(--muted);margin:10px 0 14px;display:flex;gap:6px;flex-wrap:wrap}
+.meta span{border:1px solid var(--line);border-radius:8px;padding:1px 8px}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-family:'Kufi';font-weight:900;font-size:22px}
+.price s{font-family:'Plex';font-weight:400;font-size:14px;color:var(--muted);margin-inline-start:6px}
+.price.free{color:var(--ok)}
+.icon-thumb{aspect-ratio:4/3;display:grid;place-items:center;font-size:64px;position:relative}
+.code1{background:radial-gradient(circle at 30% 30%,#ff7a59,#5a1fd1)}
+.code2{background:radial-gradient(circle at 30% 30%,#6b1414,#0b0b0b)}
+.code3{background:radial-gradient(circle at 30% 30%,#2dd4bf,#1e3a8a)}
+.svc1{background:linear-gradient(135deg,#3a2a12,#F0A63A)}
+.svc2{background:linear-gradient(135deg,#1e1b4b,#7c5cff)}
+.svc3{background:linear-gradient(135deg,#0f2f26,#3dd68c)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.step{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:24px}
+.step b{font-family:'Kufi';font-size:34px;color:var(--amber);display:block;line-height:1.2}
+.step h3{font-size:17px;margin:8px 0 4px}.step p{color:var(--muted);font-size:14.5px}
+details{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:'+';color:var(--amber);font-size:20px;line-height:1}
+details[open] summary::after{content:'−'}
+details p{color:var(--muted);margin-top:8px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+/* modal */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.modal{width:100%;max-width:440px;background:#17130F;border:1px solid var(--line);border-radius:24px;padding:26px;max-height:92vh;overflow:auto}
+.modal h3{font-family:'Kufi';font-size:21px;margin-bottom:2px}
+.modal .mp{color:var(--amber);font-weight:700;margin-bottom:16px}
+label{display:block;font-size:13.5px;color:var(--muted);margin:12px 0 5px}
+input,textarea,select{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--text);font:inherit;font-size:15px;outline:none}
+input:focus,textarea:focus{border-color:var(--amber)}
+.mrow{display:flex;gap:10px;margin-top:20px}.mrow .btn{flex:1}
+.note{font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.7}
+.done{text-align:center;padding:10px 0}
+.done .ck{width:64px;height:64px;border-radius:50%;background:var(--ok);color:#06210f;display:grid;place-items:center;font-size:32px;margin:0 auto 14px}
+.hidden{display:none}
+@media(max-width:760px){.navl{display:none}.hero{padding-top:60px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div>
+
+<nav><div class="nav">
+  <a class="brand" href="#"><span class="mark">ش</span><span>استوديو شهر<small>SHAHR STUDIO</small></span></a>
+  <div class="navl"><a href="#products">المنتجات</a><a href="#code">سورس كود</a><a href="#services">الخدمات</a><a href="#faq">الأسئلة</a></div>
+  <a class="btn" href="#products">تسوّق</a>
+</div></nav>
+
+<header class="hero wrap">
+  <span class="pill"><i></i>منتجات رقمية عربية · تحميل فوري</span>
+  <h1>قوالب وأدوات <em>تختصر عليك</em><br>نص الشغل</h1>
+  <p class="lead">مخططات، قوالب مواقع، بوستات جاهزة، وسورس كود تطبيقات عربية، من مطوّر سعودي يبني ويصمّم بنفسه.</p>
+  <div class="cta"><a class="btn" href="#products">شوف المنتجات</a><a class="btn ghost" href="free/budget-planner.pdf" download>حمّل مخطط الميزانية مجانًا</a></div>
+  <div class="trust"><span><b>١١</b> منتج وخدمة</span><span><b>١٠٠٪</b> عربي</span><span>دعم مباشر من المطوّر</span></div>
+</header>
+
+<!-- ===== المنتجات الرقمية ===== -->
+<section id="products" class="wrap">
+  <div class="sh"><div><span class="tag">منتجات رقمية</span><h2>جاهزة للتحميل</h2></div><p>ملفات PDF و HTML و PNG تشتغل على أي جهاز، وتقدر تعدّلها بسهولة.</p></div>
+  <div class="grid">
+    <article class="card"><div class="thumb"><img src="img/budget.jpg" alt="مخطط الميزانية الشهرية" loading="lazy"><span class="badge">مجاني</span></div>
+      <div class="cb"><h3>مخطط الميزانية الشهرية</h3><p>دخل، مصاريف ثابتة، سجل يومي، وأهداف ادخار، مع قاعدة ٥٠/٣٠/٢٠.</p>
+      <div class="meta"><span>PDF</span><span>٣ صفحات</span><span>A4 للطباعة</span></div>
+      <div class="buy"><span class="price free">مجاني</span><a class="btn" href="free/budget-planner.pdf" download>تحميل</a></div></div></article>
+
+    <article class="card"><div class="thumb"><img src="img/ramadan.jpg" alt="مخطط رمضان" loading="lazy"></div>
+      <div class="cb"><h3>مخطط رمضان</h3><p>متابعة الصلوات والورد لـ٣٠ يوم، الختمة، تخطيط الوجبات والمقاضي، وأهداف الشهر.</p>
+      <div class="meta"><span>PDF</span><span>٥ صفحات</span><span>A4 للطباعة</span></div>
+      <div class="buy"><span class="price">١٩ ﷼</span><button class="btn" data-p="مخطط رمضان" data-pr="19">اطلب</button></div></div></article>
+
+    <article class="card"><div class="thumb"><img src="img/landing.jpg" alt="قالب صفحة هبوط عربية" loading="lazy"><span class="badge hot">الأكثر طلبًا</span></div>
+      <div class="cb"><h3>قالب صفحة هبوط عربية</h3><p>تصميم زجاجي داكن، متجاوب مع الجوال: مزايا، أسعار، أسئلة شائعة. غيّر النص والألوان وانشره.</p>
+      <div class="meta"><span>HTML / CSS</span><span>خطوط مضمّنة</span><span>رخصة تجارية</span></div>
+      <div class="buy"><span class="price">٤٩ ﷼</span><button class="btn" data-p="قالب صفحة هبوط عربية" data-pr="49">اطلب</button></div></div></article>
+
+    <article class="card"><div class="thumb"><img src="img/posts.jpg" alt="حزمة بوستات المتاجر" loading="lazy"></div>
+      <div class="cb"><h3>حزمة بوستات المتاجر والمطاعم</h3><p>٨ بوستات إنستقرام: عروض، جديدنا، رمضان، اليوم الوطني، ساعات العمل… جاهزة وقابلة للتعديل.</p>
+      <div class="meta"><span>PNG 1080×1080</span><span>نسخ قابلة للتعديل</span></div>
+      <div class="buy"><span class="price">٢٩ ﷼</span><button class="btn" data-p="حزمة بوستات المتاجر" data-pr="29">اطلب</button></div></div></article>
+
+    <article class="card"><div class="icon-thumb svc1">🎁<span class="badge hot">وفّر ١٨ ﷼</span></div>
+      <div class="cb"><h3>الباقة الكاملة</h3><p>كل المنتجات الرقمية في ملف واحد: مخطط رمضان + قالب صفحة الهبوط + حزمة البوستات + مخطط الميزانية.</p>
+      <div class="meta"><span>٤ منتجات</span><span>تحديثات مجانية</span></div>
+      <div class="buy"><span class="price">٧٩ ﷼<s>٩٧</s></span><button class="btn" data-p="الباقة الكاملة" data-pr="79">اطلب</button></div></div></article>
+  </div>
+</section>
+
+<!-- ===== سورس كود ===== -->
+<section id="code" class="wrap">
+  <div class="sh"><div><span class="tag">للمطورين</span><h2>سورس كود تطبيقات جاهزة</h2></div><p>ألعاب جماعية عربية كاملة. خذ الكود، غيّر الاسم والألوان، وانشرها باسمك.</p></div>
+  <div class="grid">
+    <article class="card"><div class="icon-thumb code1">🕵️</div>
+      <div class="cb"><h3>برا السالفة</h3><p>لعبة اكتشاف اللاعب اللي برا السالفة، بتصميم زجاجي وملصقات بوب آرت.</p>
+      <div class="meta"><span>HTML / JS</span><span>عربي</span><span>بدون سيرفر</span></div>
+      <div class="buy"><span class="price">١٤٩ ﷼</span><button class="btn" data-p="سورس كود: برا السالفة" data-pr="149">اطلب</button></div></div></article>
+    <article class="card"><div class="icon-thumb code2">🎭</div>
+      <div class="cb"><h3>مافيا</h3><p>لعبة المافيا الجماعية: توزيع أدوار، ليل ونهار، وتصويت.</p>
+      <div class="meta"><span>HTML / JS</span><span>عربي</span><span>بدون سيرفر</span></div>
+      <div class="buy"><span class="price">١٤٩ ﷼</span><button class="btn" data-p="سورس كود: مافيا" data-pr="149">اطلب</button></div></div></article>
+    <article class="card"><div class="icon-thumb code3">🗳️</div>
+      <div class="cb"><h3>مين فينا؟</h3><p>لعبة تصويت جماعية: سؤال، الكل يصوّت، وتطلع النتيجة بشكل ممتع.</p>
+      <div class="meta"><span>HTML / JS</span><span>عربي</span><span>بدون سيرفر</span></div>
+      <div class="buy"><span class="price">٩٩ ﷼</span><button class="btn" data-p="سورس كود: مين فينا" data-pr="99">اطلب</button></div></div></article>
+  </div>
+</section>
+
+<!-- ===== الخدمات ===== -->
+<section id="services" class="wrap">
+  <div class="sh"><div><span class="tag">خدمات</span><h2>أصمم لك بنفسي</h2></div><p>سعر ثابت، ومدة تسليم واضحة، وتعديلات مشمولة.</p></div>
+  <div class="grid">
+    <article class="card"><div class="icon-thumb svc1">✦</div>
+      <div class="cb"><h3>أيقونة تطبيق</h3><p>أيقونة احترافية لتطبيقك بمقاسات App Store و Google Play.</p>
+      <div class="meta"><span>تسليم ٣ أيام</span><span>تعديلين</span></div>
+      <div class="buy"><span class="price">١٥٠ ﷼</span><button class="btn" data-p="خدمة: أيقونة تطبيق" data-pr="150">اطلب</button></div></div></article>
+    <article class="card"><div class="icon-thumb svc2">▭</div>
+      <div class="cb"><h3>صفحة هبوط لمشروعك</h3><p>صفحة عربية كاملة بهويتك، منشورة على رابط جاهز.</p>
+      <div class="meta"><span>تسليم ٥ أيام</span><span>٣ تعديلات</span><span>نشر مجاني</span></div>
+      <div class="buy"><span class="price">٤٠٠ ﷼</span><button class="btn" data-p="خدمة: صفحة هبوط" data-pr="400">اطلب</button></div></div></article>
+    <article class="card"><div class="icon-thumb svc3">◐</div>
+      <div class="cb"><h3>هوية بصرية مصغّرة</h3><p>شعار، ألوان، خطوط، ودليل استخدام مختصر لمشروعك.</p>
+      <div class="meta"><span>تسليم ٧ أيام</span><span>٣ تعديلات</span></div>
+      <div class="buy"><span class="price">٦٠٠ ﷼</span><button class="btn" data-p="خدمة: هوية بصرية مصغرة" data-pr="600">اطلب</button></div></div></article>
+  </div>
+</section>
+
+<!-- ===== طريقة الشراء ===== -->
+<section class="wrap">
+  <div class="sh"><div><span class="tag">بسيطة</span><h2>كيف تشتري؟</h2></div></div>
+  <div class="steps">
+    <div class="step"><b>١</b><h3>اطلب المنتج</h3><p>اضغط «اطلب» واكتب اسمك وجوالك.</p></div>
+    <div class="step"><b>٢</b><h3>يوصلك رابط الدفع</h3><p>نرسل لك رابط دفع آمن على الواتساب أو الإيميل.</p></div>
+    <div class="step"><b>٣</b><h3>استلم ملفاتك</h3><p>بعد الدفع يوصلك رابط التحميل مباشرة.</p></div>
+  </div>
+</section>
+
+<section id="faq" class="wrap" style="max-width:780px">
+  <div class="sh"><div><span class="tag">عندك سؤال؟</span><h2>الأسئلة الشائعة</h2></div></div>
+  <details><summary>وش طرق الدفع المتاحة؟</summary><p>نرسل لك رابط دفع تقدر تدفع فيه بمدى أو البطاقة الائتمانية أو Apple Pay.</p></details>
+  <details><summary>متى يوصلني المنتج؟</summary><p>المنتجات الرقمية توصلك بعد تأكيد الدفع مباشرة في أغلب الأوقات، وخلال ٢٤ ساعة كحد أقصى. الخدمات حسب المدة المكتوبة في كل خدمة.</p></details>
+  <details><summary>أقدر أستخدم القوالب لعملائي؟</summary><p>إيه، الرخصة تسمح تستخدمها في مشاريعك ومشاريع عملائك، لكن ما يسمح تعيد بيعها كقوالب.</p></details>
+  <details><summary>لو واجهتني مشكلة في الملف؟</summary><p>راسلنا على الإيميل ونحلها لك أو نرسل لك نسخة جديدة.</p></details>
+</section>
+
+<footer><div class="wrap foot">
+  <span>© ٢٠٢٦ استوديو شهر · عبدالرحمن الشهراني</span>
+  <a href="mailto:dhoom5ry@gmail.com">dhoom5ry@gmail.com</a>
+</div></footer>
+
+<!-- ===== نموذج الطلب (Netlify Forms) ===== -->
+<div class="ov" id="ov" role="dialog" aria-modal="true">
+  <div class="modal">
+    <form id="order" name="order" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="order">
+      <p class="hidden"><label>لا تعبّي هذا <input name="bot-field"></label></p>
+      <h3>طلب جديد</h3>
+      <p class="mp" id="mp"></p>
+      <input type="hidden" name="product" id="fp"><input type="hidden" name="price" id="fpr">
+      <label for="n">الاسم</label><input id="n" name="name" required autocomplete="name">
+      <label for="ph">رقم الجوال (واتساب)</label><input id="ph" name="phone" type="tel" inputmode="tel" required placeholder="05xxxxxxxx" autocomplete="tel">
+      <label for="em">الإيميل</label><input id="em" name="email" type="email" required autocomplete="email">
+      <label for="nt">ملاحظات (اختياري)</label><textarea id="nt" name="notes" rows="2"></textarea>
+      <div class="mrow"><button class="btn" type="submit" id="sb">أرسل الطلب</button><button class="btn ghost" type="button" data-close>إلغاء</button></div>
+      <p class="note">بعد إرسال الطلب يوصلك رابط الدفع على الواتساب أو الإيميل، وبعد الدفع يوصلك المنتج.</p>
+    </form>
+    <div class="done hidden" id="done"><div class="ck">✓</div><h3>وصلنا طلبك</h3><p class="note">بنرسل لك رابط الدفع قريب. شكرًا لثقتك!</p><div class="mrow"><button class="btn" type="button" data-close>تمام</button></div></div>
+  </div>
+</div>
+
+<script>
+const ov=document.getElementById('ov'),f=document.getElementById('order'),done=document.getElementById('done');
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('mp').textContent=b.dataset.p+' · '+b.dataset.pr+' ريال';
+  document.getElementById('fp').value=b.dataset.p;document.getElementById('fpr').value=b.dataset.pr;
+  f.classList.remove('hidden');done.classList.add('hidden');ov.classList.add('on');
+}));
+ov.addEventListener('click',e=>{if(e.target===ov||e.target.hasAttribute('data-close'))ov.classList.remove('on')});
+f.addEventListener('submit',async e=>{
+  e.preventDefault();const sb=document.getElementById('sb');sb.disabled=true;sb.textContent='جاري الإرسال…';
+  try{
+    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
+    if(!r.ok)throw 0;f.reset();f.classList.add('hidden');done.classList.remove('hidden');
+  }catch(_){alert('صار خطأ، جرّب مرة ثانية أو راسلنا على dhoom5ry@gmail.com')}
+  sb.disabled=false;sb.textContent='أرسل الطلب';
+});
+</script>
+</body>
+</html>
